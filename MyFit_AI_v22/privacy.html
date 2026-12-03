@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · MyFit AI</title>
+  <style>
+    :root{--ink:#141614;--muted:#4F5853;--line:#E3E6E4;--brand:#D94000;--canvas:#F4F5F4}
+    @media (prefers-color-scheme: dark){:root{--ink:#F3F5F4;--muted:#BCC5C0;--line:#2C3330;--brand:#FF6A2B;--canvas:#101412}}
+    body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Inter,sans-serif}
+    main{max-width:680px;margin:0 auto;padding:24px 20px 48px}
+    h1{font-size:24px;margin:8px 0 4px}
+    h2{font-size:17px;margin:28px 0 8px;color:var(--brand)}
+    p,li{color:var(--ink)}
+    .muted{color:var(--muted);font-size:14px}
+    ul{padding-left:20px}
+    .box{border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:16px}
+    a{color:var(--brand)}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy and your data</h1>
+  <p class="muted">Last updated: 12 November 2026</p>
+
+  <div class="box">
+    <strong>Short version:</strong> your meals, weight, plan, profile, name and photo are stored only on your phone. We do not run accounts, we do not sell data, and we do not show ads.
+  </div>
+
+  <h2>What is stored on your phone</h2>
+  <ul>
+    <li>Your meals, water, weigh-ins, favourites, plan and profile (age, sex, height, weight, goal).</li>
+    <li>Your name and profile photo, if you add them. The photo is stored as a small thumbnail and never uploaded.</li>
+    <li>Your settings, such as language, theme and Miko's look.</li>
+    <li>Photos you take are saved only as small thumbnails attached to the meal. They stay on your phone.</li>
+  </ul>
+  <p>This data lives in your browser's local storage for this app. Clearing the browser's site data, or using "Erase all data" in Settings, deletes it. Nothing is backed up or synced, so a new phone starts empty.</p>
+
+  <h2>What leaves your phone</h2>
+  <ul>
+    <li><strong>Barcode lookups:</strong> when you look up a barcode, the number is sent to Open Food Facts (world.openfoodfacts.org) to fetch the product.</li>
+    <li><strong>Food recognition:</strong> the first time you use photo recognition, the app downloads the recognition model from a public CDN (cdn.jsdelivr.net). The photo itself is analysed on your device.</li>
+    <li><strong>Voice:</strong> if you use Miko's voice, your phone's speech service handles it (for example Google or Apple). That service has its own privacy policy.</li>
+  </ul>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>No account sign-in and no tracking across other sites.</li>
+    <li>No advertising and no sale of your information.</li>
+    <li>We cannot see your meals, weight or plan. They are not sent to us.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Export your data as CSV from Settings at any time.</li>
+    <li>Erase everything from Settings, or uninstall the app to remove its stored data.</li>
+  </ul>
+
+  <h2>Health information</h2>
+  <p>MyFit AI gives general guidance on calories, protein and body weight. It is not medical advice. Talk to a doctor or dietitian before large diet or exercise changes, especially if you have a health condition, are pregnant, or are under 18.</p>
+
+  <h2>Cloud food scan</h2>
+  <p>If the scan service is switched on, a photo you choose for scanning is resized and sent to the scan service, which passes it to Google's Gemini API to find the foods in it. The app does not keep the photo. Google's free service may use the content to improve its products, so do not scan photos you would not want Google to see. Without the scan service, the photo is analysed on your phone.</p>
+  <h2>Contact</h2>
+  <p>Questions about privacy: <em>add your contact email here before publishing</em>.</p>
+</main>
+</body>
+</html>
